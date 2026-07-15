@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="titulop">
+        <h1>Calculadora</h1>
+
+        <div class="calculator">
+            <input type="text" id="pantalla" readonly placeholder="0">
+
+            <div class="botones">
+                <button onclick="limpiarPantalla()" class="btn-limpiar">C</button>
+                <button onclick="borraUltimo()" class="btn-borrar">Del</button>
+                <button onclick="agregarOperador('**')" class="btn-operador">xʸ</button>
+                <button onclick="calcularRaizCuadrada()" class="btn-operador">√</button>
+
+                <button onclick="agregarNumero('7')">7</button>
+                <button onclick="agregarNumero('8')">8</button>
+                <button onclick="agregarNumero('9')">9</button>
+                <button onclick="agregarOperador('/')" class="btn-operador">/</button>
+
+                <button onclick="agregarNumero('4')">4</button>
+                <button onclick="agregarNumero('5')">5</button>
+                <button onclick="agregarNumero('6')">6</button>
+                <button onclick="agregarOperador('*')" class="btn-operador">x</button>
+
+                <button onclick="agregarNumero('1')">1</button>
+                <button onclick="agregarNumero('2')">2</button>
+                <button onclick="agregarNumero('3')">3</button>
+                <button onclick="agregarOperador('-')" class="btn-operador">-</button>
+
+                <button onclick="agregarNumero('0')">0</button>
+                <button onclick="agregarNumero('.')">.</button>
+                <button onclick="calcularResultado()" class="btn-igual">=</button>
+                <button onclick="agregarOperador('+')" class="btn-operador">+</button>
+            </div>
+        </div>
+        <footer class="PieDePagina">
+          Creado por: Genesis Nohemi De la rosa Soto
+        </footer>
+    </div><script src="index.js"></script>
+</body>
+
+</html>
